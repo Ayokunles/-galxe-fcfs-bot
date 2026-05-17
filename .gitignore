@@ -1,0 +1,6 @@
+.env
+seen_campaigns.json
+__pycache__/
+*.py[cod]
+venv/
+.venv/

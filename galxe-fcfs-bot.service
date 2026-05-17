@@ -1,0 +1,16 @@
+[Unit]
+Description=Galxe FCFS Telegram Alert Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/galxe-fcfs-bot
+ExecStart=/opt/galxe-fcfs-bot/venv/bin/python /opt/galxe-fcfs-bot/main.py
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
